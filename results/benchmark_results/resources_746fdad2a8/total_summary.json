@@ -1,0 +1,26 @@
+[
+    {
+        "phase": "idle",
+        "samples": 10,
+        "mean_total_cpu_percent": 14.19,
+        "peak_total_cpu_percent": 15.700000000000001,
+        "mean_total_memory_mib": 270.79499999999996,
+        "peak_total_memory_mib": 270.877
+    },
+    {
+        "phase": "workload",
+        "samples": 53,
+        "mean_total_cpu_percent": 20.450188679245283,
+        "peak_total_cpu_percent": 114.84,
+        "mean_total_memory_mib": 329.7145849056604,
+        "peak_total_memory_mib": 397.134
+    },
+    {
+        "phase": "post",
+        "samples": 5,
+        "mean_total_cpu_percent": 6.83,
+        "peak_total_cpu_percent": 8.19,
+        "mean_total_memory_mib": 397.146,
+        "peak_total_memory_mib": 397.154
+    }
+]

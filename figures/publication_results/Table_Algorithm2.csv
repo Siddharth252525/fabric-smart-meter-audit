@@ -1,0 +1,6 @@
+operation,measured_trials,successful_trials,mean_ms,std_ms
+OpenBatch,30,30,2701.4199,248.7838
+RecordAcceptanceReceipt,30,30,2703.8315,246.472
+CloseBatch,30,30,2753.2461,271.6099
+GetBatchReceipts,30,30,417.3431,152.4362
+RecordBatchAudit,30,30,2748.9255,300.0358

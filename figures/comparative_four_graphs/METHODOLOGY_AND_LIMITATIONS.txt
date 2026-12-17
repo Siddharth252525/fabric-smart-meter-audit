@@ -1,0 +1,46 @@
+COMPARATIVE BENCHMARK METHODOLOGY
+
+Insert: RecordAcceptanceReceipt
+Query: ReadEpochRecord
+Update: CloseBatch
+Revocation: RevokeMeter (logical revocation)
+
+220 benchmark cases.
+Five repetitions per configuration.
+162,000 successful measured operations
+according to benchmark summaries.
+
+Transaction-count latency is CLI latency.
+Send-rate latency is end-to-end latency,
+including client-side queueing.
+
+Target send rate is the scheduled client-side
+offered load, not achieved blockchain TPS.
+
+Query is read-only and uses an existing active
+epoch. Update closes prepared one-receipt
+batches. Revocation revokes prepared meters
+with one epoch each. Insert records receipts
+within an open batch.
+
+Prerequisite preparation is excluded from
+measured latency and throughput.
+
+Operations use different endorsement and
+execution paths. Their comparison represents
+operation-specific workloads, not identical
+transaction semantics.
+
+Error bars represent sample standard deviation
+across five repetition-level means.
+
+All 121,500 comparative raw records verified.
+39,500 of 40,500 Insert raw records available.
+One Insert send-rate raw CSV containing 1,000
+expected records is missing, but its completed
+summary is available and retained.
+
+Insert and comparative benchmarks were
+performed in separate experimental runs.
+No formal security or maximum-capacity
+claim is implied by these results.

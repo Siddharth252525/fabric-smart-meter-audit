@@ -1,0 +1,14 @@
+{
+    "operation": "ReadEpochRecord",
+    "warmup_queries": 5,
+    "total_queries": 100,
+    "successful_queries": 100,
+    "failed_queries": 0,
+    "success_rate_percent": 100.0,
+    "mean_ms": 165.10513982,
+    "median_ms": 152.1674365,
+    "std_ms": 46.84874538631013,
+    "min_ms": 122.065037,
+    "max_ms": 473.050369,
+    "p95_ms": 258.394514
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "operation": "Insert",
+    "experiment": "transaction_count",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 2.6540492479799997,
+    "latency_std_seconds": 1.425403059288851,
+    "throughput_mean": 6.86551550467471,
+    "throughput_std": 2.572220882360473
+  },
+  {
+    "operation": "Insert",
+    "experiment": "transaction_count",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 2.485628755216,
+    "latency_std_seconds": 1.559654260309048,
+    "throughput_mean": 7.661024040003334,
+    "throughput_std": 2.654519082184677
+  },
+  {
+    "operation": "Insert",
+    "experiment": "transaction_count",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.8444546153735,
+    "latency_std_seconds": 0.09518582992107333,
+    "throughput_mean": 8.510349730023401,
+    "throughput_std": 0.5659167929764297
+  },
+  {
+    "operation": "Insert",
+    "experiment": "transaction_count",
+    "x": 600,
+    "repetitions": 5,
+    "latency_mean_seconds": 2.4360989764226666,
+    "latency_std_seconds": 1.4130906457308348,
+    "throughput_mean": 7.699543807224872,
+    "throughput_std": 2.535806835791256
+  },
+  {
+    "operation": "Insert",
+    "experiment": "transaction_count",
+    "x": 800,
+    "repetitions": 5,
+    "latency_mean_seconds": 2.2400469840485,
+    "latency_std_seconds": 0.41542429891789256,
+    "throughput_mean": 7.234264032652934,
+    "throughput_std": 1.3770998817306142
+  },
+  {
+    "operation": "Insert",
+    "experiment": "transaction_count",
+    "x": 1000,
+    "repetitions": 5,
+    "latency_mean_seconds": 2.0594362589896003,
+    "latency_std_seconds": 0.27217614564978354,
+    "throughput_mean": 7.759611131236494,
+    "throughput_std": 0.9419560461728901
+  },
+  {
+    "operation": "Insert",
+    "experiment": "send_rate",
+    "x": 50,
+    "repetitions": 5,
+    "latency_mean_seconds": 53.035774277025396,
+    "latency_std_seconds": 27.564749995071644,
+    "throughput_mean": 9.634433005226349,
+    "throughput_std": 3.0381172123337237
+  },
+  {
+    "operation": "Insert",
+    "experiment": "send_rate",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 55.379089527437635,
+    "latency_std_seconds": 17.672717289943233,
+    "throughput_mean": 9.160554103167515,
+    "throughput_std": 2.7055369707841113
+  },
+  {
+    "operation": "Insert",
+    "experiment": "send_rate",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 49.431361383681036,
+    "latency_std_seconds": 9.409878272098924,
+    "throughput_mean": 10.085298508541305,
+    "throughput_std": 2.0071431908320454
+  },
+  {
+    "operation": "Insert",
+    "experiment": "send_rate",
+    "x": 300,
+    "repetitions": 5,
+    "latency_mean_seconds": 58.85830213739458,
+    "latency_std_seconds": 18.3659504029029,
+    "throughput_mean": 9.001356238427585,
+    "throughput_std": 1.9537468374407925
+  },
+  {
+    "operation": "Insert",
+    "experiment": "send_rate",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 53.98822449496731,
+    "latency_std_seconds": 9.998804554381184,
+    "throughput_mean": 9.299457657702899,
+    "throughput_std": 2.557344149104896
+  },
+  {
+    "operation": "Query",
+    "experiment": "transaction_count",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 0.8658235718479992,
+    "latency_std_seconds": 0.0675982203637815,
+    "throughput_mean": 17.774317876157628,
+    "throughput_std": 1.1841382600543442
+  },
+  {
+    "operation": "Query",
+    "experiment": "transaction_count",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 0.8824881969029993,
+    "latency_std_seconds": 0.021262864069641927,
+    "throughput_mean": 17.69984271255924,
+    "throughput_std": 0.40928306792998176
+  },
+  {
+    "operation": "Query",
+    "experiment": "transaction_count",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 0.883143755656014,
+    "latency_std_seconds": 0.025622968728655108,
+    "throughput_mean": 17.903914335949576,
+    "throughput_std": 0.5086025273751196
+  },
+  {
+    "operation": "Query",
+    "experiment": "transaction_count",
+    "x": 600,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.0936272982329935,
+    "latency_std_seconds": 0.4831828821573445,
+    "throughput_mean": 16.088421453497546,
+    "throughput_std": 4.4509892011823275
+  },
+  {
+    "operation": "Query",
+    "experiment": "transaction_count",
+    "x": 800,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.150361143935251,
+    "latency_std_seconds": 0.5800885816811614,
+    "throughput_mean": 15.849380854813036,
+    "throughput_std": 5.1550511637884915
+  },
+  {
+    "operation": "Query",
+    "experiment": "transaction_count",
+    "x": 1000,
+    "repetitions": 5,
+    "latency_mean_seconds": 0.8573656234105994,
+    "latency_std_seconds": 0.17438008366930272,
+    "throughput_mean": 19.287365427773562,
+    "throughput_std": 4.684831337471709
+  },
+  {
+    "operation": "Query",
+    "experiment": "send_rate",
+    "x": 50,
+    "repetitions": 5,
+    "latency_mean_seconds": 28.175738934210695,
+    "latency_std_seconds": 29.59983632451773,
+    "throughput_mean": 17.98921181174947,
+    "throughput_std": 8.295847031632698
+  },
+  {
+    "operation": "Query",
+    "experiment": "send_rate",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 23.618564205313312,
+    "latency_std_seconds": 7.965555107780443,
+    "throughput_mean": 18.380664272811476,
+    "throughput_std": 5.663622425198106
+  },
+  {
+    "operation": "Query",
+    "experiment": "send_rate",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 32.11939536318953,
+    "latency_std_seconds": 21.38734291645555,
+    "throughput_mean": 18.485611640934266,
+    "throughput_std": 6.946198780912159
+  },
+  {
+    "operation": "Query",
+    "experiment": "send_rate",
+    "x": 300,
+    "repetitions": 5,
+    "latency_mean_seconds": 34.60504028333837,
+    "latency_std_seconds": 24.688504157242026,
+    "throughput_mean": 18.07117926226905,
+    "throughput_std": 7.128669626630557
+  },
+  {
+    "operation": "Query",
+    "experiment": "send_rate",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 24.641693929898725,
+    "latency_std_seconds": 4.49595799081498,
+    "throughput_mean": 20.24357985169149,
+    "throughput_std": 4.527037822206792
+  },
+  {
+    "operation": "Update",
+    "experiment": "transaction_count",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 2.0714353713399833,
+    "latency_std_seconds": 1.767397333047933,
+    "throughput_mean": 10.280682682580732,
+    "throughput_std": 4.220968701023947
+  },
+  {
+    "operation": "Update",
+    "experiment": "transaction_count",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.3844376837199635,
+    "latency_std_seconds": 0.20967152636337383,
+    "throughput_mean": 11.498298367910397,
+    "throughput_std": 1.5641806193714056
+  },
+  {
+    "operation": "Update",
+    "experiment": "transaction_count",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.3873707695635058,
+    "latency_std_seconds": 0.10958352942742075,
+    "throughput_mean": 11.502603009776607,
+    "throughput_std": 0.8921226799919075
+  },
+  {
+    "operation": "Update",
+    "experiment": "transaction_count",
+    "x": 600,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.3561324217803268,
+    "latency_std_seconds": 0.10057877031827096,
+    "throughput_mean": 11.784546611361916,
+    "throughput_std": 0.8909175211070945
+  },
+  {
+    "operation": "Update",
+    "experiment": "transaction_count",
+    "x": 800,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.375129194996512,
+    "latency_std_seconds": 0.1050069891434207,
+    "throughput_mean": 11.640064377514308,
+    "throughput_std": 0.9455972979665831
+  },
+  {
+    "operation": "Update",
+    "experiment": "transaction_count",
+    "x": 1000,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.3520519186658047,
+    "latency_std_seconds": 0.07787406605546221,
+    "throughput_mean": 11.789414977949818,
+    "throughput_std": 0.724037356377752
+  },
+  {
+    "operation": "Update",
+    "experiment": "send_rate",
+    "x": 50,
+    "repetitions": 5,
+    "latency_mean_seconds": 34.34621601681551,
+    "latency_std_seconds": 3.9533936372811844,
+    "throughput_mean": 11.47798651957598,
+    "throughput_std": 1.1568894733192339
+  },
+  {
+    "operation": "Update",
+    "experiment": "send_rate",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 40.997513452615785,
+    "latency_std_seconds": 3.9500100562868816,
+    "throughput_mean": 11.049990376647653,
+    "throughput_std": 1.0706881376936463
+  },
+  {
+    "operation": "Update",
+    "experiment": "send_rate",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 43.15471782237356,
+    "latency_std_seconds": 3.2928999450870853,
+    "throughput_mean": 11.120446590900297,
+    "throughput_std": 0.9254924577586523
+  },
+  {
+    "operation": "Update",
+    "experiment": "send_rate",
+    "x": 300,
+    "repetitions": 5,
+    "latency_mean_seconds": 43.08721426955869,
+    "latency_std_seconds": 3.5068022915076136,
+    "throughput_mean": 11.352852601029756,
+    "throughput_std": 0.9523138679356368
+  },
+  {
+    "operation": "Update",
+    "experiment": "send_rate",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 44.50754994817621,
+    "latency_std_seconds": 4.101758968100859,
+    "throughput_mean": 10.944326711685855,
+    "throughput_std": 0.9136455578105704
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "transaction_count",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.1796932224399934,
+    "latency_std_seconds": 0.08670998160011172,
+    "throughput_mean": 13.237492694090431,
+    "throughput_std": 1.031847947820687
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "transaction_count",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.2002988580279779,
+    "latency_std_seconds": 0.08615079898512078,
+    "throughput_mean": 13.127549338643036,
+    "throughput_std": 1.0382785509909627
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "transaction_count",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.214597699903019,
+    "latency_std_seconds": 0.07539308993064911,
+    "throughput_mean": 13.107321979361885,
+    "throughput_std": 0.8354009737400693
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "transaction_count",
+    "x": 600,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.261105337643671,
+    "latency_std_seconds": 0.058285704941624134,
+    "throughput_mean": 12.630065939947702,
+    "throughput_std": 0.5868184634978282
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "transaction_count",
+    "x": 800,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.2502740732610127,
+    "latency_std_seconds": 0.0819805414475789,
+    "throughput_mean": 12.7778345378779,
+    "throughput_std": 0.8299707705976214
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "transaction_count",
+    "x": 1000,
+    "repetitions": 5,
+    "latency_mean_seconds": 1.324914388192587,
+    "latency_std_seconds": 0.25827824008500594,
+    "throughput_mean": 12.267632797214109,
+    "throughput_std": 2.023649882986338
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "send_rate",
+    "x": 50,
+    "repetitions": 5,
+    "latency_mean_seconds": 32.19341484273752,
+    "latency_std_seconds": 7.127959616514351,
+    "throughput_mean": 12.185413968835444,
+    "throughput_std": 1.824711852732832
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "send_rate",
+    "x": 100,
+    "repetitions": 5,
+    "latency_mean_seconds": 36.059305755945815,
+    "latency_std_seconds": 5.049754823047471,
+    "throughput_mean": 12.448118763257883,
+    "throughput_std": 1.3889433623939422
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "send_rate",
+    "x": 200,
+    "repetitions": 5,
+    "latency_mean_seconds": 39.05723665266005,
+    "latency_std_seconds": 3.3012880847899226,
+    "throughput_mean": 12.274239733606553,
+    "throughput_std": 0.9559157445752118
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "send_rate",
+    "x": 300,
+    "repetitions": 5,
+    "latency_mean_seconds": 38.583047541286234,
+    "latency_std_seconds": 1.1512793909443364,
+    "throughput_mean": 12.511731323922199,
+    "throughput_std": 0.3735434339917894
+  },
+  {
+    "operation": "Revocation",
+    "experiment": "send_rate",
+    "x": 400,
+    "repetitions": 5,
+    "latency_mean_seconds": 40.12205888546028,
+    "latency_std_seconds": 3.404821413495946,
+    "throughput_mean": 12.214589034392208,
+    "throughput_std": 1.1584583451629478
+  }
+]

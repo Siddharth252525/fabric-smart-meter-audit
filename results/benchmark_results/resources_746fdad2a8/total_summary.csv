@@ -1,0 +1,4 @@
+phase,samples,mean_total_cpu_percent,peak_total_cpu_percent,mean_total_memory_mib,peak_total_memory_mib
+idle,10,14.19,15.700000000000001,270.79499999999996,270.877
+workload,53,20.450188679245283,114.84,329.7145849056604,397.134
+post,5,6.83,8.19,397.146,397.154

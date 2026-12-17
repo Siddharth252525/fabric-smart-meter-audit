@@ -1,0 +1,47 @@
+[
+    {
+        "operation": "RegisterMeter",
+        "planned_trials": 30,
+        "attempted_trials": 30,
+        "successful_trials": 30,
+        "failed_trials": 0,
+        "skipped_trials": 0,
+        "completion_rate_percent": 100.0,
+        "mean_ms": 2473.5806880333334,
+        "median_ms": 2309.525536,
+        "std_ms": 331.2960987126994,
+        "min_ms": 2259.989062,
+        "max_ms": 3426.667376,
+        "p95_ms": 3135.661127
+    },
+    {
+        "operation": "RegisterEpoch",
+        "planned_trials": 30,
+        "attempted_trials": 30,
+        "successful_trials": 30,
+        "failed_trials": 0,
+        "skipped_trials": 0,
+        "completion_rate_percent": 100.0,
+        "mean_ms": 2437.5023536333333,
+        "median_ms": 2314.2465285,
+        "std_ms": 262.4343549494357,
+        "min_ms": 2255.906303,
+        "max_ms": 3015.392564,
+        "p95_ms": 2971.820782
+    },
+    {
+        "operation": "RevokeMeter",
+        "planned_trials": 30,
+        "attempted_trials": 30,
+        "successful_trials": 30,
+        "failed_trials": 0,
+        "skipped_trials": 0,
+        "completion_rate_percent": 100.0,
+        "mean_ms": 2427.2487635666666,
+        "median_ms": 2306.1042390000002,
+        "std_ms": 247.36570084064155,
+        "min_ms": 2257.205001,
+        "max_ms": 3016.299282,
+        "p95_ms": 2990.281388
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "workers": 1,
+        "repetitions": 3,
+        "submitted": 120,
+        "successful": 120,
+        "failed": 0,
+        "mean_tps": 0.4452827239342342,
+        "std_tps": 0.013136536179882644,
+        "min_tps": 0.43038613600479875,
+        "max_tps": 0.45520838219408793,
+        "mean_latency_ms": 2246.6574668083335,
+        "success_rate_percent": 100.0,
+        "all_batches_closed": true
+    },
+    {
+        "workers": 2,
+        "repetitions": 3,
+        "submitted": 120,
+        "successful": 120,
+        "failed": 0,
+        "mean_tps": 0.8763825686442517,
+        "std_tps": 0.011547593362601957,
+        "min_tps": 0.8656725101581273,
+        "max_tps": 0.8886163985012185,
+        "mean_latency_ms": 2281.6480490416666,
+        "success_rate_percent": 100.0,
+        "all_batches_closed": true
+    },
+    {
+        "workers": 4,
+        "repetitions": 3,
+        "submitted": 120,
+        "successful": 120,
+        "failed": 0,
+        "mean_tps": 1.7391486583140754,
+        "std_tps": 0.03509629628786505,
+        "min_tps": 1.70317542279978,
+        "max_tps": 1.7732967969804811,
+        "mean_latency_ms": 2299.5524697416668,
+        "success_rate_percent": 100.0,
+        "all_batches_closed": true
+    },
+    {
+        "workers": 8,
+        "repetitions": 3,
+        "submitted": 120,
+        "successful": 120,
+        "failed": 0,
+        "mean_tps": 3.3623149814066693,
+        "std_tps": 0.04516131421317813,
+        "min_tps": 3.310168985930786,
+        "max_tps": 3.3887630369178496,
+        "mean_latency_ms": 2375.736879233333,
+        "success_rate_percent": 100.0,
+        "all_batches_closed": true
+    },
+    {
+        "workers": 16,
+        "repetitions": 3,
+        "submitted": 120,
+        "successful": 120,
+        "failed": 0,
+        "mean_tps": 12.846759448207324,
+        "std_tps": 0.6237031049658747,
+        "min_tps": 12.213026482622913,
+        "max_tps": 13.4599238543685,
+        "mean_latency_ms": 1170.3813211,
+        "success_rate_percent": 100.0,
+        "all_batches_closed": true
+    }
+]

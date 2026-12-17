@@ -1,0 +1,13 @@
+All 55 benchmark summaries are available.
+40500 measured transactions reported successful.
+All 55 batches reported closed.
+39500 individual transaction CSV records available.
+Missing raw CSV: RATE_36a1644b69_3_50.csv
+The original aggregate summary is retained.
+No missing measurements were fabricated.
+Send-rate experiments span a VM restart.
+Send rate means target client-side offered load,
+not achieved blockchain submission rate.
+Transaction-count latency excludes executor queueing.
+Send-rate end-to-end latency includes queueing.
+Error bars represent sample SD across five runs.

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "Blockchain-Based Smart Meter Registration and Batch Auditing"
+type: software
+authors:
+  - given-names: Siddharth Singh
+    family-names: Shekhawat
+version: "1.0.0"
+license: Apache-2.0
+keywords:
+  - Hyperledger Fabric
+  - Blockchain
+  - Smart Meter
+  - Private Data Collections
+  - Batch Auditing
+  - Performance Benchmarking

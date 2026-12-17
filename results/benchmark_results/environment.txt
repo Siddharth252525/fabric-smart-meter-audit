@@ -1,0 +1,61 @@
+========== EXPERIMENT DATE ==========
+Thu Dec 17 01:19:23 AM IST 2026
+========== OPERATING SYSTEM ==========
+PRETTY_NAME="Ubuntu 24.04.3 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.3 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+========== CPU ==========
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              Intel(R) Core(TM) Ultra 7 155H
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+========== MEMORY ==========
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       1.5Gi       2.3Gi       2.7Mi       4.0Gi       6.0Gi
+Swap:             0B          0B          0B
+========== DISK ==========
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        35G   11G   22G  33% /
+========== DOCKER VERSION ==========
+Docker version 29.1.2, build 890dcca
+========== FABRIC VERSION ==========
+peer:
+ Version: v2.5.16
+ Commit SHA: f871cf9
+ Go version: go1.26.4
+ OS/Arch: linux/amd64
+ Chaincode:
+  Base Docker Label: org.hyperledger.fabric
+  Docker Namespace: hyperledger
+
+========== GO VERSION ==========
+go version go1.27.5 linux/amd64
+========== PYTHON VERSION ==========
+Python 3.12.3
+========== VIRTUALIZATION ==========
+oracle
+========== DOCKER RESOURCE USAGE ==========
+NAME                                                                                                         CPU %     MEM USAGE / LIMIT    MEM %
+dev-peer0.org2.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb   0.00%     6.25MiB / 2GiB       0.31%
+dev-peer0.org3.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb   0.00%     6.316MiB / 2GiB      0.31%
+dev-peer0.org1.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb   0.00%     6.113MiB / 2GiB      0.30%
+peer0.org3.example.com                                                                                       6.79%     50.64MiB / 7.57GiB   0.65%
+ca_org3                                                                                                      0.00%     8.609MiB / 7.57GiB   0.11%
+peer0.org2.example.com                                                                                       5.02%     46.37MiB / 7.57GiB   0.60%
+peer0.org1.example.com                                                                                       5.24%     61.14MiB / 7.57GiB   0.79%
+orderer.example.com                                                                                          0.18%     13.24MiB / 7.57GiB   0.17%
+ca_orderer                                                                                                   0.00%     8.809MiB / 7.57GiB   0.11%
+ca_org1                                                                                                      0.00%     8.555MiB / 7.57GiB   0.11%
+ca_org2                                                                                                      0.00%     8.578MiB / 7.57GiB   0.11%

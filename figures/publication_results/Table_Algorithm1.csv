@@ -1,0 +1,5 @@
+operation,measured_trials,successful_trials,mean_ms,std_ms
+RegisterMeter,30,30,2473.5807,331.2961
+RegisterEpoch,30,30,2437.5024,262.4344
+RevokeMeter,30,30,2427.2488,247.3657
+ReadEpochRecord,100,100,165.1051,46.8487

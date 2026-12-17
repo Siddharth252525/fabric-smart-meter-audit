@@ -1,0 +1,20 @@
+[
+    {
+        "repetition": 1,
+        "transaction_count": 100,
+        "workers": 16,
+        "submitted": 100,
+        "successful": 100,
+        "failed": 0,
+        "success_rate_percent": 100.0,
+        "elapsed_seconds": 12.512471213000026,
+        "throughput_tps": 7.992026378938115,
+        "mean_latency_ms": 1944.53310313,
+        "median_latency_ms": 1893.633608,
+        "std_latency_ms": 710.7355959787442,
+        "min_latency_ms": 824.352195,
+        "max_latency_ms": 3104.310015,
+        "p95_latency_ms": 2956.731449,
+        "batch_closed": true
+    }
+]

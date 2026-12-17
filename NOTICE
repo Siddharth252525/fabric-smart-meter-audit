@@ -1,0 +1,16 @@
+Blockchain-Based Smart Meter Registration and Batch Auditing
+
+Original research implementation:
+Copyright 2026 Siddharth Singh Shekhawat
+
+The deployment/deployCC3.sh script is derived from
+Hyperledger Fabric Samples, licensed under Apache 2.0.
+
+Upstream repository:
+https://github.com/hyperledger/fabric-samples
+
+Upstream commit:
+5789681b4f4d24e58fa40f19a69f5496892374b6
+
+Modifications include three-organization chaincode
+installation, approval and commitment.

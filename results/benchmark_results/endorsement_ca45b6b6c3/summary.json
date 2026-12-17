@@ -1,0 +1,39 @@
+[
+    {
+        "endorsing_peers": 2,
+        "organizations": [
+            2,
+            3
+        ],
+        "planned_trials": 30,
+        "attempted_trials": 30,
+        "successful_trials": 30,
+        "failed_trials": 0,
+        "success_rate_percent": 100.0,
+        "mean_ms": 2204.4370333,
+        "median_ms": 2176.0445975000002,
+        "std_ms": 138.4857809484235,
+        "min_ms": 2148.855866,
+        "max_ms": 2929.550913,
+        "p95_ms": 2236.659101
+    },
+    {
+        "endorsing_peers": 3,
+        "organizations": [
+            1,
+            2,
+            3
+        ],
+        "planned_trials": 30,
+        "attempted_trials": 30,
+        "successful_trials": 30,
+        "failed_trials": 0,
+        "success_rate_percent": 100.0,
+        "mean_ms": 2208.3989334333332,
+        "median_ms": 2192.1847955,
+        "std_ms": 95.37837124695342,
+        "min_ms": 2168.116907,
+        "max_ms": 2707.784213,
+        "p95_ms": 2230.652236
+    }
+]

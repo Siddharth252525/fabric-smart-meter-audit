@@ -1,0 +1,299 @@
+[
+    {
+        "phase": "idle",
+        "container": "ca_orderer",
+        "samples": 10,
+        "mean_cpu_percent": 0.003,
+        "peak_cpu_percent": 0.03,
+        "mean_memory_mib": 8.809,
+        "peak_memory_mib": 8.809
+    },
+    {
+        "phase": "idle",
+        "container": "ca_org1",
+        "samples": 10,
+        "mean_cpu_percent": 0.003,
+        "peak_cpu_percent": 0.03,
+        "mean_memory_mib": 8.555,
+        "peak_memory_mib": 8.555
+    },
+    {
+        "phase": "idle",
+        "container": "ca_org2",
+        "samples": 10,
+        "mean_cpu_percent": 0.002,
+        "peak_cpu_percent": 0.02,
+        "mean_memory_mib": 8.578,
+        "peak_memory_mib": 8.578
+    },
+    {
+        "phase": "idle",
+        "container": "ca_org3",
+        "samples": 10,
+        "mean_cpu_percent": 0.002,
+        "peak_cpu_percent": 0.02,
+        "mean_memory_mib": 8.609,
+        "peak_memory_mib": 8.609
+    },
+    {
+        "phase": "idle",
+        "container": "dev-peer0.org1.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 10,
+        "mean_cpu_percent": 0.015,
+        "peak_cpu_percent": 0.15,
+        "mean_memory_mib": 7.023,
+        "peak_memory_mib": 7.023
+    },
+    {
+        "phase": "idle",
+        "container": "dev-peer0.org2.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 10,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 7.109,
+        "peak_memory_mib": 7.109
+    },
+    {
+        "phase": "idle",
+        "container": "dev-peer0.org3.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 10,
+        "mean_cpu_percent": 0.002,
+        "peak_cpu_percent": 0.02,
+        "mean_memory_mib": 6.984,
+        "peak_memory_mib": 6.984
+    },
+    {
+        "phase": "idle",
+        "container": "orderer.example.com",
+        "samples": 10,
+        "mean_cpu_percent": 0.388,
+        "peak_cpu_percent": 2.33,
+        "mean_memory_mib": 27.38,
+        "peak_memory_mib": 27.38
+    },
+    {
+        "phase": "idle",
+        "container": "peer0.org1.example.com",
+        "samples": 10,
+        "mean_cpu_percent": 4.525,
+        "peak_cpu_percent": 5.44,
+        "mean_memory_mib": 71.32199999999999,
+        "peak_memory_mib": 71.33
+    },
+    {
+        "phase": "idle",
+        "container": "peer0.org2.example.com",
+        "samples": 10,
+        "mean_cpu_percent": 4.658,
+        "peak_cpu_percent": 5.52,
+        "mean_memory_mib": 57.47,
+        "peak_memory_mib": 57.47
+    },
+    {
+        "phase": "idle",
+        "container": "peer0.org3.example.com",
+        "samples": 10,
+        "mean_cpu_percent": 4.592,
+        "peak_cpu_percent": 6.4,
+        "mean_memory_mib": 58.956,
+        "peak_memory_mib": 59.04
+    },
+    {
+        "phase": "workload",
+        "container": "ca_orderer",
+        "samples": 53,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.809,
+        "peak_memory_mib": 8.809
+    },
+    {
+        "phase": "workload",
+        "container": "ca_org1",
+        "samples": 53,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.555,
+        "peak_memory_mib": 8.555
+    },
+    {
+        "phase": "workload",
+        "container": "ca_org2",
+        "samples": 53,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.578,
+        "peak_memory_mib": 8.578
+    },
+    {
+        "phase": "workload",
+        "container": "ca_org3",
+        "samples": 53,
+        "mean_cpu_percent": 0.006981132075471698,
+        "peak_cpu_percent": 0.37,
+        "mean_memory_mib": 8.609,
+        "peak_memory_mib": 8.609
+    },
+    {
+        "phase": "workload",
+        "container": "dev-peer0.org1.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 53,
+        "mean_cpu_percent": 0.37886792452830187,
+        "peak_cpu_percent": 5.94,
+        "mean_memory_mib": 7.8856792452830184,
+        "peak_memory_mib": 8.875
+    },
+    {
+        "phase": "workload",
+        "container": "dev-peer0.org2.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 53,
+        "mean_cpu_percent": 1.0877358490566038,
+        "peak_cpu_percent": 36.17,
+        "mean_memory_mib": 8.104490566037736,
+        "peak_memory_mib": 8.918
+    },
+    {
+        "phase": "workload",
+        "container": "dev-peer0.org3.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 53,
+        "mean_cpu_percent": 0.36754716981132074,
+        "peak_cpu_percent": 4.61,
+        "mean_memory_mib": 8.009264150943396,
+        "peak_memory_mib": 8.938
+    },
+    {
+        "phase": "workload",
+        "container": "orderer.example.com",
+        "samples": 53,
+        "mean_cpu_percent": 1.1252830188679246,
+        "peak_cpu_percent": 11.22,
+        "mean_memory_mib": 37.342830188679244,
+        "peak_memory_mib": 50.94
+    },
+    {
+        "phase": "workload",
+        "container": "peer0.org1.example.com",
+        "samples": 53,
+        "mean_cpu_percent": 6.053584905660378,
+        "peak_cpu_percent": 33.57,
+        "mean_memory_mib": 86.57584905660377,
+        "peak_memory_mib": 103.2
+    },
+    {
+        "phase": "workload",
+        "container": "peer0.org2.example.com",
+        "samples": 53,
+        "mean_cpu_percent": 5.680377358490566,
+        "peak_cpu_percent": 24.25,
+        "mean_memory_mib": 72.1111320754717,
+        "peak_memory_mib": 89.88
+    },
+    {
+        "phase": "workload",
+        "container": "peer0.org3.example.com",
+        "samples": 53,
+        "mean_cpu_percent": 5.749811320754717,
+        "peak_cpu_percent": 30.36,
+        "mean_memory_mib": 75.1343396226415,
+        "peak_memory_mib": 92.45
+    },
+    {
+        "phase": "post",
+        "container": "ca_orderer",
+        "samples": 5,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.809,
+        "peak_memory_mib": 8.809
+    },
+    {
+        "phase": "post",
+        "container": "ca_org1",
+        "samples": 5,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.555,
+        "peak_memory_mib": 8.555
+    },
+    {
+        "phase": "post",
+        "container": "ca_org2",
+        "samples": 5,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.578,
+        "peak_memory_mib": 8.578
+    },
+    {
+        "phase": "post",
+        "container": "ca_org3",
+        "samples": 5,
+        "mean_cpu_percent": 0.004,
+        "peak_cpu_percent": 0.02,
+        "mean_memory_mib": 8.609,
+        "peak_memory_mib": 8.609
+    },
+    {
+        "phase": "post",
+        "container": "dev-peer0.org1.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 5,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.789,
+        "peak_memory_mib": 8.789
+    },
+    {
+        "phase": "post",
+        "container": "dev-peer0.org2.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 5,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.918,
+        "peak_memory_mib": 8.918
+    },
+    {
+        "phase": "post",
+        "container": "dev-peer0.org3.example.com-smartmeter_1.0-834944e3270a70a22ef5a45f83942318f7196e7d924d0cacea0d89a2aeda19eb",
+        "samples": 5,
+        "mean_cpu_percent": 0.0,
+        "peak_cpu_percent": 0.0,
+        "mean_memory_mib": 8.406,
+        "peak_memory_mib": 8.406
+    },
+    {
+        "phase": "post",
+        "container": "orderer.example.com",
+        "samples": 5,
+        "mean_cpu_percent": 0.15,
+        "peak_cpu_percent": 0.21,
+        "mean_memory_mib": 50.948,
+        "peak_memory_mib": 50.95
+    },
+    {
+        "phase": "post",
+        "container": "peer0.org1.example.com",
+        "samples": 5,
+        "mean_cpu_percent": 2.076,
+        "peak_cpu_percent": 2.34,
+        "mean_memory_mib": 103.2,
+        "peak_memory_mib": 103.2
+    },
+    {
+        "phase": "post",
+        "container": "peer0.org2.example.com",
+        "samples": 5,
+        "mean_cpu_percent": 2.572,
+        "peak_cpu_percent": 3.2,
+        "mean_memory_mib": 89.88,
+        "peak_memory_mib": 89.88
+    },
+    {
+        "phase": "post",
+        "container": "peer0.org3.example.com",
+        "samples": 5,
+        "mean_cpu_percent": 2.028,
+        "peak_cpu_percent": 2.57,
+        "mean_memory_mib": 92.454,
+        "peak_memory_mib": 92.46
+    }
+]
